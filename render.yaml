@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pvz-garden-defense
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"

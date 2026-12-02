@@ -1,0 +1,13 @@
+{
+  "name": "pvz-garden-defense-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "植物大战僵尸花园保卫战：单机 + 局域网/公网联机",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
